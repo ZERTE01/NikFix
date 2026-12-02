@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 6ab17b5c770c9c440a942831e7f68abf
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/wall_slide/slide_loop.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -206,10 +213,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/wall_slide/slide_loop.png
-  uploadId: 997704

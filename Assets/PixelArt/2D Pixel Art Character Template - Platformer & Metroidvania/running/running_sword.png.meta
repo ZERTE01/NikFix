@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 53c1189e1a150ca4e95e52426e42dc6d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running_sword.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -284,10 +291,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running_sword.png
-  uploadId: 997704

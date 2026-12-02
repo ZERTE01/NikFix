@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 27c091c4434a9d64e98be4cef056e49c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/crouch/crouch_gun_shoot.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -258,10 +265,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/crouch/crouch_gun_shoot.png
-  uploadId: 997704

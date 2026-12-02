@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: c29ac858bcbcd0149bedc3536855c5c1
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -284,10 +291,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running.png
-  uploadId: 997704

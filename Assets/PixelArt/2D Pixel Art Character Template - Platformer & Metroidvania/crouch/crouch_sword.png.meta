@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: c52d305d35a2c7b458b92f19bea301b6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/crouch/crouch_sword.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -258,10 +265,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/crouch/crouch_sword.png
-  uploadId: 997704

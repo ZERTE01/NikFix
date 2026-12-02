@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 825112e9d7bd6a44bb1e3d6f765b0d2c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/jump/jump.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -414,10 +421,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/jump/jump.png
-  uploadId: 997704

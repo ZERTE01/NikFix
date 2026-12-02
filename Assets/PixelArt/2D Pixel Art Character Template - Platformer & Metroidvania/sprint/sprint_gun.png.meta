@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 85d445be58b98ac4cb456f64519b1b43
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/sprint/sprint_gun.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -284,10 +291,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/sprint/sprint_gun.png
-  uploadId: 997704

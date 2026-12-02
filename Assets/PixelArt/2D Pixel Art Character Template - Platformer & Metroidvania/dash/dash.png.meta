@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 93d7c53d30a40c14696794ae8bd70a89
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/dash/dash.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -362,10 +369,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/dash/dash.png
-  uploadId: 997704

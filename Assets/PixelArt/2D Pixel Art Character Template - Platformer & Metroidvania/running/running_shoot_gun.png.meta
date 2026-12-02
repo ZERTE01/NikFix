@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 5b880c3590cedec4bab602b79788a11f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 408592
+  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
+  packageVersion: 1.0
+  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running_shoot_gun.png
+  uploadId: 997704
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -336,10 +343,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 408592
-  packageName: 2D Pixel Art Character Template - Platformer & Metroidvania
-  packageVersion: 1.0
-  assetPath: Assets/Josee/2D Pixel Art Character Template - Platformer & Metroidvania/running/running_shoot_gun.png
-  uploadId: 997704
