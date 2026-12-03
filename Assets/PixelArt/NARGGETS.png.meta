@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a5db37edbb1cbc74ca37271ceece6d28
+guid: 7d316a6cd5264b544b130d1bc6ebd409
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4616590195062942246
-    second: sprite_unity_64x64-1.png (1)_0
+      213: 3645853914545449216
+    second: NARGGETS_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: sprite_unity_64x64-1.png (1)_0
+      name: NARGGETS_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 4
-        width: 56
-        height: 56
+        x: 89
+        y: 129
+        width: 332
+        height: 512
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ad5d8b56da39eefb0800000000000000
-      internalID: -4616590195062942246
+      spriteID: 009e27791dca89230800000000000000
+      internalID: 3645853914545449216
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      sprite_unity_64x64-1.png (1)_0: -4616590195062942246
+      NARGGETS_0: 3645853914545449216
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
