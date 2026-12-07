@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -41,3 +41,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: fundo
+    uniqueID: 4212118239
+    locked: 0
+  - name: "ch\xE3o"
+    uniqueID: 2431404999
+    locked: 0
+  - name: maquina
+    uniqueID: 77083793
+    locked: 0
+  - name: player
+    uniqueID: 4006043179
+    locked: 0
+  m_RenderingLayers:
+  - Default
